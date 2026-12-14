@@ -29,32 +29,5 @@ window.addEventListener("scroll", () => {
   });
 });
 
-// 3. Contact form (DEMO ONLY – nothing is sent or saved)
-const form = document.getElementById("contactForm");
-const statusText = document.getElementById("formStatus");
-
-form.addEventListener("submit", (event) => {
-  event.preventDefault(); // stop the page from reloading
-
-  const name = document.getElementById("name").value.trim();
-  const email = document.getElementById("email").value.trim();
-  const message = document.getElementById("message").value.trim();
-  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-  if (!name || !email || !message) {
-    showStatus("Fill in your name, email and message.", "error");
-  } else if (!emailPattern.test(email)) {
-    showStatus("Enter a valid email address, like name@example.com.", "error");
-  } else {
-    showStatus("Demo: your message was checked but not sent. Database connectivity will be added later.", "ok");
-    form.reset();
-  }
-});
-
-function showStatus(text, type) {
-  statusText.textContent = text;
-  statusText.className = "form-status " + type;
-}
-
-// 4. Show the current year in the footer automatically
+// 3. Show the current year in the footer automatically
 document.getElementById("year").textContent = new Date().getFullYear();

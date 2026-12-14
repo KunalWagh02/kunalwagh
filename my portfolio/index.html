@@ -1,139 +1,56 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kunal Santosh Wagh | Portfolio</title>
-  <!-- Free Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
 
-  <!-- ===== Navigation bar ===== -->
-  <header class="navbar">
-    <a href="#home" class="logo">
-      <!-- LOGO PLACEHOLDER: replace this span with <img src="images/logo.png" alt="Logo"> -->
-          <span class="logo-box">KW</span>
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p>Have a question or project idea? Feel free to contact me!</p>
 
-    </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
-    <nav>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About Me</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <form
+    id="contact-form"
+    action="https://script.google.com/macros/s/AKfycbye4y_BA7S1SlRT4liLT876M8wZ9L84D2Iq-SNvqNZSZddpZyJYVGWVM9LCHNfrhCxVlg/exec"
+    method="POST"
+    target="contact-response"
+  >
 
-  <main>
-    <!-- ===== Home ===== -->
-    <section id="home" class="hero">
-      <div class="hero-text">
-        <p class="hero-hello">Hi, I’m</p>
-        <h1>Kunal Santosh Wagh</h1>
-        <p class="hero-course">First-Year B.Tech CSE, Semester I, Indira University</p>
-        <div class="hero-buttons">
-          <a href="#projects" class="btn btn-primary">View my project</a>
-          <a href="#contact" class="btn btn-outline">Contact me</a>
-        </div>
-      </div>
-      <!-- PROFILE PHOTO PLACEHOLDER: replace the div with <img src="images/profile.jpg" alt="Kunal Santosh Wagh" class="profile-photo"> -->
-      <div class="profile-photo placeholder"><img src="kunalwagh.png"
-     alt="Kunal Wagh"
-     class="profile-photo">
-</div>
-    </section>
+    <label for="name">Name</label>
+    <input
+      type="text"
+      id="name"
+      name="name"
+      maxlength="80"
+      placeholder="Enter your name"
+      required
+    >
 
-    <!-- ===== About Me ===== -->
-    <section id="about" class="section">
-      <h2>About me</h2>
-      <p class="lead">I am a tech passionate person with hobbies in sports.</p>
-      <p>I am currently a first-year B.Tech Computer Science and Engineering student in Semester I at Indira University.</p>
-    </section>
+    <label for="email">Email</label>
+    <input
+      type="email"
+      id="email"
+      name="email"
+      maxlength="254"
+      placeholder="Enter your email"
+      required
+    >
 
-    <!-- ===== Skills ===== -->
-    <section id="skills" class="section alt">
-      <h2>Technical skills</h2>
-      <ul class="skill-list">
-        <li>C Programming</li>
-        <li>Generative AI</li>
-        <li>Digital Productivity Tools</li>
-      </ul>
-    </section>
+    <label for="message">Message</label>
+    <textarea
+      id="message"
+      name="message"
+      maxlength="2000"
+      placeholder="Write your message"
+      required
+    ></textarea>
 
-    <!-- ===== Projects ===== -->
-    <section id="projects" class="section">
-      <h2>Projects</h2>
-      <article class="project">
-        <!-- PROJECT POSTER PLACEHOLDER: replace with <img src="images/poster.jpg" alt="Project poster" class="poster"> -->
-        <div class="poster placeholder">    <div>
-        <h4>Project Poster</h4>
-        <img src="poster mini project.png"
-             alt="StudentTask Project Poster">
-    </div>
-</div>
-        <div class="project-info">
-          <h3>Personalized Task Management to increase the Productivity</h3>
-          <p>My app will highlight the priority as a student to be given on a daily basis, which will help me to focus on my learning.</p>
-          <p class="note">Mini-project (in progress)</p>
-        </div>
-      </article>
-      <!-- VIDEO PLACEHOLDER: replace the div with
-           <video src="images/demo.mp4" controls class="video"></video> -->
-      <div class="video placeholder"><div>
-        <h4>Project Video</h4>
-        <video controls preload="metadata">
-            <source src="Smart_Waste_Management_Guide.mp4"
-                    type="video/mp4">
-        </video>
-    </div>
-</div>
-    </section>
+    <button type="submit">Send Message</button>
 
-    <!-- ===== Certifications ===== -->
-    <section id="certifications" class="section alt">
-      <h2>Certifications</h2>
-      <p>Certificates will be added here as I earn them.</p>
-      <!-- Copy this block for each certificate you earn -->
-      <div class="cert placeholder-cert">
-        <h3>Certificate name</h3>
-        <p>Issued by: organisation name &middot; Year</p>
-      </div>
-    </section>
+    <p>
+      Your details will be stored privately
+      and used only to respond to your message.
+    </p>
 
-    <!-- ===== Contact ===== -->
-    <section id="contact" class="section">
-      <h2>Contact</h2>
-      <p>Find me online or send a message using the form below.</p>
-      <div class="social">
-        <a href="https://github.com/KunalWagh02" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/kunal-wagh-b02649437/" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
+  </form>
 
-      <form id="contactForm" class="contact-form" novalidate>
-        <p class="demo-banner"><strong>Demonstration only:</strong> this form does not send or store messages yet. Database connectivity will be added later.</p>
-        <label for="name">Name</label>
-        <input type="text" id="name" required>
-        <label for="email">Email</label>
-        <input type="email" id="email" required>
-        <label for="message">Message</label>
-        <textarea id="message" rows="5" required></textarea>
-        <button type="submit" class="btn btn-primary">Send message (demo)</button>
-        <p id="formStatus" class="form-status" role="status"></p>
-      </form>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <p>&copy; <span id="year"></span> Kunal Santosh Wagh</p>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-</html>
+  <iframe
+    name="contact-response"
+    title="Contact form response"
+    hidden
+  ></iframe>
+</section>

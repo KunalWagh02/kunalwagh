@@ -1,0 +1,56 @@
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p>Have a question or project idea? Feel free to contact me!</p>
+
+  <form
+    id="contact-form"
+    action="https://script.google.com/macros/s/AKfycbye4y_BA7S1SlRT4liLT876M8wZ9L84D2Iq-SNvqNZSZddpZyJYVGWVM9LCHNfrhCxVlg/exec"
+    method="POST"
+    target="contact-response"
+  >
+
+    <label for="name">Name</label>
+    <input
+      type="text"
+      id="name"
+      name="name"
+      maxlength="80"
+      placeholder="Enter your name"
+      required
+    >
+
+    <label for="email">Email</label>
+    <input
+      type="email"
+      id="email"
+      name="email"
+      maxlength="254"
+      placeholder="Enter your email"
+      required
+    >
+
+    <label for="message">Message</label>
+    <textarea
+      id="message"
+      name="message"
+      maxlength="2000"
+      placeholder="Write your message"
+      required
+    ></textarea>
+
+    <button type="submit">Send Message</button>
+
+    <p>
+      Your details will be stored privately
+      and used only to respond to your message.
+    </p>
+
+  </form>
+
+  <iframe
+    name="contact-response"
+    title="Contact form response"
+    hidden
+  ></iframe>
+</section>
